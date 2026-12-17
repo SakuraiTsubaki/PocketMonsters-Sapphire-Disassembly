@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "axis": "Disassembly",
+  "game": "Sapphire",
+  "function": "DoSoftReset",
+  "origin_reference": "axp-j-rev0-retail",
+  "release_count": 12,
+  "generator": {
+    "repository": "SakuraiTsubaki/Disassembly",
+    "tool": "tools/catalog_gba_do_soft_reset.py",
+    "tool_sha256": "60b215ab8d0a1aba543a51764de8a3311a13c2d982db4b56afd63af9ae5c17a7"
+  },
+  "outputs": [
+    {
+      "path": "src/do_soft_reset.s",
+      "sha256": "e1bf83ede1d56eea08d1a2d68ab0e5196b502844fc5c65ff706da3535a72da2c"
+    },
+    {
+      "path": "analysis/sapphire-global-release-catalog.json",
+      "sha256": "147447b6d6cf6094edb9b94d7ca8e9ba8c874f1db7fbea43897684ce712ec67a"
+    },
+    {
+      "path": "analysis/axp-j-rev0-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "39f2a7d41bda04a0130450fb73ec758212c01a89a3d3494eca30435b6dccf892"
+    },
+    {
+      "path": "analysis/axp-j-rev0-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "791a1a0633d69778c9fa2f69f7c070e16f2ad54b6cc9ff014b0b1a9188f72d21"
+    },
+    {
+      "path": "analysis/axp-e-rev0-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "901c71c78e8969340e6aa13685f53dd8fb463afebcbb2edd53e5d125ff1dcc3d"
+    },
+    {
+      "path": "analysis/axp-e-rev0-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "df3a1cfc2ab096a0d7ef0e1ee51e6cc5b443028c004854e5457151b01324a4eb"
+    },
+    {
+      "path": "analysis/axp-e-rev1-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "5e49ba67330ba24549aaaa80dca5930aa30fb408e3231673ba83a57572cb7421"
+    },
+    {
+      "path": "analysis/axp-e-rev1-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "eb0606e9735930e366e70d6e47dcf3a58522eeb1652e19815dac5ea98a44b717"
+    },
+    {
+      "path": "analysis/axp-e-rev2-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "6490e144000cad2d7ec949258575aff2c0fb52baef240114455d37fd1fc7dc9a"
+    },
+    {
+      "path": "analysis/axp-e-rev2-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "1cb9d9806ae2f4f659a50698e218b378eb42254c15226f0d867c6d48fb1f51d8"
+    },
+    {
+      "path": "analysis/axp-d-rev0-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "e3f13a0a231817a8f2272edf047368ee7e0891f55159b1559e6bd4fc3fe0c1db"
+    },
+    {
+      "path": "analysis/axp-d-rev0-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "81df7504cf794312c1ee29e534c960b6c1edcfb4464adb2a8eb45328ae69d6f9"
+    },
+    {
+      "path": "analysis/axp-d-rev1-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "92480991517044c704f1fcc73179450b3ce8c851c54d3a5d4de071a93f2202e8"
+    },
+    {
+      "path": "analysis/axp-d-rev1-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "f15b3cc80fd9e06db1a712f5257e2b75d59ccd65dc96889f82ef684249c25188"
+    },
+    {
+      "path": "analysis/axp-f-rev0-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "5d481d77e030376d73f272a91c07b418cbce1c26d152f2e334012bd5b7bcb8bb"
+    },
+    {
+      "path": "analysis/axp-f-rev0-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "3ceafac5994c422e57626a07c1fccc5a4ccb1b202c184c481f19aaa135ab2507"
+    },
+    {
+      "path": "analysis/axp-f-rev1-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "78b33637af4d3b7bbe5492d76b2388db529cecd23fa434871b649e5b172a3fe4"
+    },
+    {
+      "path": "analysis/axp-f-rev1-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "ae875642d0c7d3484a4d94c1ab87051f6e64e71f8d9ab8087694e7aa094cfa2c"
+    },
+    {
+      "path": "analysis/axp-i-rev0-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "f5352cb3a2b9e637b4e3f10b7184326b082b2d5757af2017c5e2268debb50d20"
+    },
+    {
+      "path": "analysis/axp-i-rev0-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "17e14c2e66577e3a0726fa18778f0f353eba5d39dd2c70971d5148c880c648a2"
+    },
+    {
+      "path": "analysis/axp-i-rev1-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "0318a311d68ac253c57e476133c429261489e582676ab0df79c852aea1a8065a"
+    },
+    {
+      "path": "analysis/axp-i-rev1-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "961cbf920fb26974f6b7ea946730f0f28553d1eb5c47d3dbcb8cd262ef40717a"
+    },
+    {
+      "path": "analysis/axp-s-rev0-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "5a5bc8124c6b8deb15c2a0f390d003e52f8f892c91395493225f9c103420d8c9"
+    },
+    {
+      "path": "analysis/axp-s-rev0-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "ab7f41d1ba8f4b212371c7511f052d613689987ed15a75dc040a77cc8a8d7b44"
+    },
+    {
+      "path": "analysis/axp-s-rev1-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "457025f73d45654b7978fff85035a7ae4f543ad738b4a4496c9079ddef04b8eb"
+    },
+    {
+      "path": "analysis/axp-s-rev1-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "cdd92d65c4f86513513986d332b787dad17c30f476316ea4d9366603fa316c60"
+    },
+    {
+      "path": "analysis/do-soft-reset-disassembly-summary.json",
+      "sha256": "32e4afe9d6a1a24220151bb16285ba9e6cd9778776ae29e29a7f2f028dd0a688"
+    },
+    {
+      "path": "research/do-soft-reset-disassembly.md",
+      "sha256": "8b98486b829b67d99c7b35ef5908882cbed71634d32d6b4e0c353797a2a2fb2b"
+    },
+    {
+      "path": "tests/test_do_soft_reset_disassembly.py",
+      "sha256": "a744a03f1b770bff49293646dbd2ef31783eebe6298fbb91c69c59ba0bf03561"
+    }
+  ],
+  "raw_rom_bytes_included": false
+}

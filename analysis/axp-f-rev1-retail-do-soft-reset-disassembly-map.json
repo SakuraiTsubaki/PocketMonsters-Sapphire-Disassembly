@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "axis": "Disassembly",
+  "target": {
+    "release": "axp-f-rev1-retail",
+    "sha256": "476ef6e6534894d0646265a4db77fff84b10f04fde81f0730dd07b28f086fb04"
+  },
+  "source": "src/do_soft_reset.s",
+  "source_sha256": "e1bf83ede1d56eea08d1a2d68ab0e5196b502844fc5c65ff706da3535a72da2c",
+  "function": {
+    "name": "DoSoftReset",
+    "address": "0x080007E8",
+    "range_end_exclusive": "0x08000844",
+    "variant": "rtc-full-reset",
+    "rom_code_range": {
+      "start_offset": 2024,
+      "end_offset_exclusive": 2116,
+      "length": 92,
+      "sha256": "3d78ec1874919d10fa6d3c7b1248981d80855e62e60e1a29462cf3d4cc8e0e64",
+      "raw_bytes_published": false
+    },
+    "cfg": "analysis/axp-f-rev1-retail-do-soft-reset-disassembly-cfg.json"
+  },
+  "calls": [
+    {
+      "name": "m4aSoundVSyncOff",
+      "source": "0x080007F0",
+      "target": "0x081E68B4"
+    },
+    {
+      "name": "ScanlineEffect_Stop",
+      "source": "0x080007F4",
+      "target": "0x08089AB4"
+    },
+    {
+      "name": "SiiRtcProtect",
+      "source": "0x08000834",
+      "target": "0x081E82B8"
+    },
+    {
+      "name": "SoftReset",
+      "source": "0x0800083A",
+      "target": "0x081E8B90"
+    }
+  ],
+  "hardware_writes": {
+    "REG_IME": "0x04000208",
+    "dma_control_high": [
+      "0x040000C6",
+      "0x040000D2",
+      "0x040000DE"
+    ]
+  },
+  "behavior": {
+    "interrupt_master_enable": 0,
+    "dma_channels_stopped": [
+      1,
+      2,
+      3
+    ],
+    "rtc_protected": true,
+    "soft_reset_mask": "0xFF"
+  },
+  "origin_reference": false,
+  "naming_basis": {
+    "repository": "pret/pokeruby",
+    "commit": "5784633ce4ef7ade1a7f2d2d0c288e3d5e6cdd7f",
+    "path": "src/main.c",
+    "match_kind": "Thumb call order, hardware addresses, DMA masks, and reset constant",
+    "raw_rom_bytes_published": false
+  },
+  "raw_rom_bytes_included": false
+}

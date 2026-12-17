@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "rom_base": 134217728,
+  "start_offset": 2024,
+  "start_address": 134219752,
+  "scan_limit_address": 134219844,
+  "instruction_halfwords": 46,
+  "canonical_instruction_bytes_sha256": "3d78ec1874919d10fa6d3c7b1248981d80855e62e60e1a29462cf3d4cc8e0e64",
+  "range_start": 134219752,
+  "range_end": 134219844,
+  "return_observed": true,
+  "instructions": [
+    {
+      "address": 134219752,
+      "source_offset": 2024,
+      "halfword": 46352,
+      "bytes_le": "10b5",
+      "kind": "other"
+    },
+    {
+      "address": 134219754,
+      "source_offset": 2026,
+      "halfword": 18710,
+      "bytes_le": "1649",
+      "kind": "other"
+    },
+    {
+      "address": 134219756,
+      "source_offset": 2028,
+      "halfword": 8192,
+      "bytes_le": "0020",
+      "kind": "other"
+    },
+    {
+      "address": 134219758,
+      "source_offset": 2030,
+      "halfword": 32776,
+      "bytes_le": "0880",
+      "kind": "other"
+    },
+    {
+      "address": 134219760,
+      "source_offset": 2032,
+      "halfword": 61926,
+      "bytes_le": "e6f1",
+      "kind": "call",
+      "target": 136210612
+    },
+    {
+      "address": 134219762,
+      "source_offset": 2034,
+      "halfword": 63584,
+      "bytes_le": "60f8",
+      "kind": "bl-suffix"
+    },
+    {
+      "address": 134219764,
+      "source_offset": 2036,
+      "halfword": 61577,
+      "bytes_le": "89f0",
+      "kind": "call",
+      "target": 134781620
+    },
+    {
+      "address": 134219766,
+      "source_offset": 2038,
+      "halfword": 63838,
+      "bytes_le": "5ef9",
+      "kind": "bl-suffix"
+    },
+    {
+      "address": 134219768,
+      "source_offset": 2040,
+      "halfword": 18707,
+      "bytes_le": "1349",
+      "kind": "other"
+    },
+    {
+      "address": 134219770,
+      "source_offset": 2042,
+      "halfword": 35146,
+      "bytes_le": "4a89",
+      "kind": "other"
+    },
+    {
+      "address": 134219772,
+      "source_offset": 2044,
+      "halfword": 19219,
+      "bytes_le": "134b",
+      "kind": "other"
+    },
+    {
+      "address": 134219774,
+      "source_offset": 2046,
+      "halfword": 7192,
+      "bytes_le": "181c",
+      "kind": "other"
+    },
+    {
+      "address": 134219776,
+      "source_offset": 2048,
+      "halfword": 16400,
+      "bytes_le": "1040",
+      "kind": "other"
+    },
+    {
+      "address": 134219778,
+      "source_offset": 2050,
+      "halfword": 33096,
+      "bytes_le": "4881",
+      "kind": "other"
+    },
+    {
+      "address": 134219780,
+      "source_offset": 2052,
+      "halfword": 35148,
+      "bytes_le": "4c89",
+      "kind": "other"
+    },
+    {
+      "address": 134219782,
+      "source_offset": 2054,
+      "halfword": 18962,
+      "bytes_le": "124a",
+      "kind": "other"
+    },
+    {
+      "address": 134219784,
+      "source_offset": 2056,
+      "halfword": 7184,
+      "bytes_le": "101c",
+      "kind": "other"
+    },
+    {
+      "address": 134219786,
+      "source_offset": 2058,
+      "halfword": 16416,
+      "bytes_le": "2040",
+      "kind": "other"
+    },
+    {
+      "address": 134219788,
+      "source_offset": 2060,
+      "halfword": 33096,
+      "bytes_le": "4881",
+      "kind": "other"
+    },
+    {
+      "address": 134219790,
+      "source_offset": 2062,
+      "halfword": 35144,
+      "bytes_le": "4889",
+      "kind": "other"
+    },
+    {
+      "address": 134219792,
+      "source_offset": 2064,
+      "halfword": 12556,
+      "bytes_le": "0c31",
+      "kind": "other"
+    },
+    {
+      "address": 134219794,
+      "source_offset": 2066,
+      "halfword": 35148,
+      "bytes_le": "4c89",
+      "kind": "other"
+    },
+    {
+      "address": 134219796,
+      "source_offset": 2068,
+      "halfword": 7192,
+      "bytes_le": "181c",
+      "kind": "other"
+    },
+    {
+      "address": 134219798,
+      "source_offset": 2070,
+      "halfword": 16416,
+      "bytes_le": "2040",
+      "kind": "other"
+    },
+    {
+      "address": 134219800,
+      "source_offset": 2072,
+      "halfword": 33096,
+      "bytes_le": "4881",
+      "kind": "other"
+    },
+    {
+      "address": 134219802,
+      "source_offset": 2074,
+      "halfword": 35148,
+      "bytes_le": "4c89",
+      "kind": "other"
+    },
+    {
+      "address": 134219804,
+      "source_offset": 2076,
+      "halfword": 7184,
+      "bytes_le": "101c",
+      "kind": "other"
+    },
+    {
+      "address": 134219806,
+      "source_offset": 2078,
+      "halfword": 16416,
+      "bytes_le": "2040",
+      "kind": "other"
+    },
+    {
+      "address": 134219808,
+      "source_offset": 2080,
+      "halfword": 33096,
+      "bytes_le": "4881",
+      "kind": "other"
+    },
+    {
+      "address": 134219810,
+      "source_offset": 2082,
+      "halfword": 35144,
+      "bytes_le": "4889",
+      "kind": "other"
+    },
+    {
+      "address": 134219812,
+      "source_offset": 2084,
+      "halfword": 18443,
+      "bytes_le": "0b48",
+      "kind": "other"
+    },
+    {
+      "address": 134219814,
+      "source_offset": 2086,
+      "halfword": 35137,
+      "bytes_le": "4189",
+      "kind": "other"
+    },
+    {
+      "address": 134219816,
+      "source_offset": 2088,
+      "halfword": 16395,
+      "bytes_le": "0b40",
+      "kind": "other"
+    },
+    {
+      "address": 134219818,
+      "source_offset": 2090,
+      "halfword": 33091,
+      "bytes_le": "4381",
+      "kind": "other"
+    },
+    {
+      "address": 134219820,
+      "source_offset": 2092,
+      "halfword": 35137,
+      "bytes_le": "4189",
+      "kind": "other"
+    },
+    {
+      "address": 134219822,
+      "source_offset": 2094,
+      "halfword": 16394,
+      "bytes_le": "0a40",
+      "kind": "other"
+    },
+    {
+      "address": 134219824,
+      "source_offset": 2096,
+      "halfword": 33090,
+      "bytes_le": "4281",
+      "kind": "other"
+    },
+    {
+      "address": 134219826,
+      "source_offset": 2098,
+      "halfword": 35136,
+      "bytes_le": "4089",
+      "kind": "other"
+    },
+    {
+      "address": 134219828,
+      "source_offset": 2100,
+      "halfword": 61927,
+      "bytes_le": "e7f1",
+      "kind": "call",
+      "target": 136217272
+    },
+    {
+      "address": 134219830,
+      "source_offset": 2102,
+      "halfword": 64832,
+      "bytes_le": "40fd",
+      "kind": "bl-suffix"
+    },
+    {
+      "address": 134219832,
+      "source_offset": 2104,
+      "halfword": 8447,
+      "bytes_le": "ff20",
+      "kind": "other"
+    },
+    {
+      "address": 134219834,
+      "source_offset": 2106,
+      "halfword": 61928,
+      "bytes_le": "e8f1",
+      "kind": "call",
+      "target": 136219536
+    },
+    {
+      "address": 134219836,
+      "source_offset": 2108,
+      "halfword": 63913,
+      "bytes_le": "a9f9",
+      "kind": "bl-suffix"
+    },
+    {
+      "address": 134219838,
+      "source_offset": 2110,
+      "halfword": 48144,
+      "bytes_le": "10bc",
+      "kind": "other"
+    },
+    {
+      "address": 134219840,
+      "source_offset": 2112,
+      "halfword": 48129,
+      "bytes_le": "01bc",
+      "kind": "return-pop"
+    },
+    {
+      "address": 134219842,
+      "source_offset": 2114,
+      "halfword": 18176,
+      "bytes_le": "0047",
+      "kind": "return-branch"
+    }
+  ],
+  "edges": [],
+  "calls": [
+    {
+      "source": 134219760,
+      "target": 136210612
+    },
+    {
+      "source": 134219764,
+      "target": 134781620
+    },
+    {
+      "source": 134219828,
+      "target": 136217272
+    },
+    {
+      "source": 134219834,
+      "target": 136219536
+    }
+  ],
+  "returns": [
+    134219842
+  ],
+  "source_size": 16777216,
+  "source_sha256": "476ef6e6534894d0646265a4db77fff84b10f04fde81f0730dd07b28f086fb04"
+}

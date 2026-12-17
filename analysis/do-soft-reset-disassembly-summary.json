@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "axis": "Disassembly",
+  "game": "Sapphire",
+  "function": "DoSoftReset",
+  "origin_reference": "axp-j-rev0-retail",
+  "release_count": 12,
+  "source": "src/do_soft_reset.s",
+  "releases": [
+    {
+      "id": "axp-j-rev0-retail",
+      "language": "Japanese",
+      "revision": 0,
+      "build_kind": "retail",
+      "sha256": "6a5ff7656531ab41d1ea9cd8f2d045ab6228405b43f3ee09ea3ff5077c0f60c9",
+      "origin_reference": true,
+      "address": "0x080006B8",
+      "code_sha256": "d46172e96c054367d83ecffa85ecf5ac1c9adb9522f3a39c95692c30bab71270",
+      "variant": "rtc-full-reset",
+      "soft_reset_mask": "0xFF",
+      "call_targets": {
+        "m4aSoundVSyncOff": "0x081AEF54",
+        "ScanlineEffect_Stop": "0x08086428",
+        "SiiRtcProtect": "0x081B0968",
+        "SoftReset": "0x081B1240"
+      },
+      "evidence": {
+        "map": "analysis/axp-j-rev0-retail-do-soft-reset-disassembly-map.json",
+        "cfg": "analysis/axp-j-rev0-retail-do-soft-reset-disassembly-cfg.json"
+      }
+    },
+    {
+      "id": "axp-e-rev0-retail",
+      "language": "English",
+      "revision": 0,
+      "build_kind": "retail",
+      "sha256": "c36c1b899503e8823ee7eb607eea583adcef7ea92ff804838b193c227f2c6657",
+      "origin_reference": false,
+      "address": "0x080006B4",
+      "code_sha256": "20a57b4b780e3ee360a25ef97f41baab8035385557c49306d8cbd46b44acdb52",
+      "variant": "rtc-full-reset",
+      "soft_reset_mask": "0xFF",
+      "call_targets": {
+        "m4aSoundVSyncOff": "0x081DE4BC",
+        "ScanlineEffect_Stop": "0x08089578",
+        "SiiRtcProtect": "0x081DFEC0",
+        "SoftReset": "0x081E0798"
+      },
+      "evidence": {
+        "map": "analysis/axp-e-rev0-retail-do-soft-reset-disassembly-map.json",
+        "cfg": "analysis/axp-e-rev0-retail-do-soft-reset-disassembly-cfg.json"
+      }
+    },
+    {
+      "id": "axp-e-rev1-retail",
+      "language": "English",
+      "revision": 1,
+      "build_kind": "retail",
+      "sha256": "2f680a43e5c57aede4cb3b2cb04f7e15079efc122c88edaacfd6026db6e920ac",
+      "origin_reference": false,
+      "address": "0x080006B4",
+      "code_sha256": "575d9bb252ae88c99cc75f43adbc0a1a435dd906ed2484a253fd90d33e04846d",
+      "variant": "rtc-full-reset",
+      "soft_reset_mask": "0xFF",
+      "call_targets": {
+        "m4aSoundVSyncOff": "0x081DE4D4",
+        "ScanlineEffect_Stop": "0x08089598",
+        "SiiRtcProtect": "0x081DFED8",
+        "SoftReset": "0x081E07B0"
+      },
+      "evidence": {
+        "map": "analysis/axp-e-rev1-retail-do-soft-reset-disassembly-map.json",
+        "cfg": "analysis/axp-e-rev1-retail-do-soft-reset-disassembly-cfg.json"
+      }
+    },
+    {
+      "id": "axp-e-rev2-retail",
+      "language": "English",
+      "revision": 2,
+      "build_kind": "retail",
+      "sha256": "02ca41513580a8b780989dee428df747b52a0b1a55bec617886b4059eb1152fb",
+      "origin_reference": false,
+      "address": "0x080006B4",
+      "code_sha256": "575d9bb252ae88c99cc75f43adbc0a1a435dd906ed2484a253fd90d33e04846d",
+      "variant": "rtc-full-reset",
+      "soft_reset_mask": "0xFF",
+      "call_targets": {
+        "m4aSoundVSyncOff": "0x081DE4D4",
+        "ScanlineEffect_Stop": "0x08089598",
+        "SiiRtcProtect": "0x081DFED8",
+        "SoftReset": "0x081E07B0"
+      },
+      "evidence": {
+        "map": "analysis/axp-e-rev2-retail-do-soft-reset-disassembly-map.json",
+        "cfg": "analysis/axp-e-rev2-retail-do-soft-reset-disassembly-cfg.json"
+      }
+    },
+    {
+      "id": "axp-d-rev0-retail",
+      "language": "German",
+      "revision": 0,
+      "build_kind": "retail",
+      "sha256": "93273046f4a89990bfb162ce1c3661982e3d9e6b8e677b6b31c44353207ea13d",
+      "origin_reference": false,
+      "address": "0x080007E8",
+      "code_sha256": "28e481db6b5c9366465ffcb3ee4ca90f318b3537eaf021dabb931c71be816c1b",
+      "variant": "rtc-full-reset",
+      "soft_reset_mask": "0xFF",
+      "call_targets": {
+        "m4aSoundVSyncOff": "0x081EB42C",
+        "ScanlineEffect_Stop": "0x080899CC",
+        "SiiRtcProtect": "0x081ECE30",
+        "SoftReset": "0x081ED708"
+      },
+      "evidence": {
+        "map": "analysis/axp-d-rev0-retail-do-soft-reset-disassembly-map.json",
+        "cfg": "analysis/axp-d-rev0-retail-do-soft-reset-disassembly-cfg.json"
+      }
+    },
+    {
+      "id": "axp-d-rev1-retail",
+      "language": "German",
+      "revision": 1,
+      "build_kind": "retail",
+      "sha256": "c27271a60fdeadc6eed957e0392e7d878998ae1765487bf7567fa9331e432ead",
+      "origin_reference": false,
+      "address": "0x080007E8",
+      "code_sha256": "28e481db6b5c9366465ffcb3ee4ca90f318b3537eaf021dabb931c71be816c1b",
+      "variant": "rtc-full-reset",
+      "soft_reset_mask": "0xFF",
+      "call_targets": {
+        "m4aSoundVSyncOff": "0x081EB42C",
+        "ScanlineEffect_Stop": "0x080899CC",
+        "SiiRtcProtect": "0x081ECE30",
+        "SoftReset": "0x081ED708"
+      },
+      "evidence": {
+        "map": "analysis/axp-d-rev1-retail-do-soft-reset-disassembly-map.json",
+        "cfg": "analysis/axp-d-rev1-retail-do-soft-reset-disassembly-cfg.json"
+      }
+    },
+    {
+      "id": "axp-f-rev0-retail",
+      "language": "French",
+      "revision": 0,
+      "build_kind": "retail",
+      "sha256": "687dcb560ad4ecec719c9ee94b5a58bde3185d5afbceaf8560b6b907a493f92e",
+      "origin_reference": false,
+      "address": "0x080007E8",
+      "code_sha256": "3d78ec1874919d10fa6d3c7b1248981d80855e62e60e1a29462cf3d4cc8e0e64",
+      "variant": "rtc-full-reset",
+      "soft_reset_mask": "0xFF",
+      "call_targets": {
+        "m4aSoundVSyncOff": "0x081E68B4",
+        "ScanlineEffect_Stop": "0x08089AB4",
+        "SiiRtcProtect": "0x081E82B8",
+        "SoftReset": "0x081E8B90"
+      },
+      "evidence": {
+        "map": "analysis/axp-f-rev0-retail-do-soft-reset-disassembly-map.json",
+        "cfg": "analysis/axp-f-rev0-retail-do-soft-reset-disassembly-cfg.json"
+      }
+    },
+    {
+      "id": "axp-f-rev1-retail",
+      "language": "French",
+      "revision": 1,
+      "build_kind": "retail",
+      "sha256": "476ef6e6534894d0646265a4db77fff84b10f04fde81f0730dd07b28f086fb04",
+      "origin_reference": false,
+      "address": "0x080007E8",
+      "code_sha256": "3d78ec1874919d10fa6d3c7b1248981d80855e62e60e1a29462cf3d4cc8e0e64",
+      "variant": "rtc-full-reset",
+      "soft_reset_mask": "0xFF",
+      "call_targets": {
+        "m4aSoundVSyncOff": "0x081E68B4",
+        "ScanlineEffect_Stop": "0x08089AB4",
+        "SiiRtcProtect": "0x081E82B8",
+        "SoftReset": "0x081E8B90"
+      },
+      "evidence": {
+        "map": "analysis/axp-f-rev1-retail-do-soft-reset-disassembly-map.json",
+        "cfg": "analysis/axp-f-rev1-retail-do-soft-reset-disassembly-cfg.json"
+      }
+    },
+    {
+      "id": "axp-i-rev0-retail",
+      "language": "Italian",
+      "revision": 0,
+      "build_kind": "retail",
+      "sha256": "74795c4301e02121d2687e0d1b89335534dae1a18af72e022725589f28c97fe0",
+      "origin_reference": false,
+      "address": "0x080007E8",
+      "code_sha256": "ad19e6e9a0cd7d6e1d76ee85743dfb3f27f5f3ba486768a7c0e0378baec24f79",
+      "variant": "rtc-full-reset",
+      "soft_reset_mask": "0xFF",
+      "call_targets": {
+        "m4aSoundVSyncOff": "0x081E0148",
+        "ScanlineEffect_Stop": "0x0808996C",
+        "SiiRtcProtect": "0x081E1B4C",
+        "SoftReset": "0x081E2424"
+      },
+      "evidence": {
+        "map": "analysis/axp-i-rev0-retail-do-soft-reset-disassembly-map.json",
+        "cfg": "analysis/axp-i-rev0-retail-do-soft-reset-disassembly-cfg.json"
+      }
+    },
+    {
+      "id": "axp-i-rev1-retail",
+      "language": "Italian",
+      "revision": 1,
+      "build_kind": "retail",
+      "sha256": "e2f75b0ce7c55d5cbe6ec23eee5f2806101a02a00a13b3c4fdfe7f7d3e8b6898",
+      "origin_reference": false,
+      "address": "0x080007E8",
+      "code_sha256": "ad19e6e9a0cd7d6e1d76ee85743dfb3f27f5f3ba486768a7c0e0378baec24f79",
+      "variant": "rtc-full-reset",
+      "soft_reset_mask": "0xFF",
+      "call_targets": {
+        "m4aSoundVSyncOff": "0x081E0148",
+        "ScanlineEffect_Stop": "0x0808996C",
+        "SiiRtcProtect": "0x081E1B4C",
+        "SoftReset": "0x081E2424"
+      },
+      "evidence": {
+        "map": "analysis/axp-i-rev1-retail-do-soft-reset-disassembly-map.json",
+        "cfg": "analysis/axp-i-rev1-retail-do-soft-reset-disassembly-cfg.json"
+      }
+    },
+    {
+      "id": "axp-s-rev0-retail",
+      "language": "Spanish",
+      "revision": 0,
+      "build_kind": "retail",
+      "sha256": "23f26d9858944b86bab00019f3aee3b50ba8c5d100dba650177025078208aea9",
+      "origin_reference": false,
+      "address": "0x080007E8",
+      "code_sha256": "720a05c5f83aee16f25e34bd31c1310619d4b0ade9348014329c9478c11a4dea",
+      "variant": "rtc-full-reset",
+      "soft_reset_mask": "0xFF",
+      "call_targets": {
+        "m4aSoundVSyncOff": "0x081E31CC",
+        "ScanlineEffect_Stop": "0x08089A54",
+        "SiiRtcProtect": "0x081E4BD0",
+        "SoftReset": "0x081E54A8"
+      },
+      "evidence": {
+        "map": "analysis/axp-s-rev0-retail-do-soft-reset-disassembly-map.json",
+        "cfg": "analysis/axp-s-rev0-retail-do-soft-reset-disassembly-cfg.json"
+      }
+    },
+    {
+      "id": "axp-s-rev1-retail",
+      "language": "Spanish",
+      "revision": 1,
+      "build_kind": "retail",
+      "sha256": "6b91637f07b902cfe7401eeb237ea44e13354ab5f5b487c9cf24ce3708385f6a",
+      "origin_reference": false,
+      "address": "0x080007E8",
+      "code_sha256": "720a05c5f83aee16f25e34bd31c1310619d4b0ade9348014329c9478c11a4dea",
+      "variant": "rtc-full-reset",
+      "soft_reset_mask": "0xFF",
+      "call_targets": {
+        "m4aSoundVSyncOff": "0x081E31CC",
+        "ScanlineEffect_Stop": "0x08089A54",
+        "SiiRtcProtect": "0x081E4BD0",
+        "SoftReset": "0x081E54A8"
+      },
+      "evidence": {
+        "map": "analysis/axp-s-rev1-retail-do-soft-reset-disassembly-map.json",
+        "cfg": "analysis/axp-s-rev1-retail-do-soft-reset-disassembly-cfg.json"
+      }
+    }
+  ],
+  "raw_rom_bytes_included": false
+}
